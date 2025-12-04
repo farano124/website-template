@@ -480,22 +480,6 @@ img {
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.1);
-}
-
-/* Footer */
-footer {
-    background: #2c3e50;
-    padding: 30px 0;
-    text-align: center;
-    color: #ecf0f1;
-    border-top: none;
-}
-
-/* Animations */
-.animate-up {
-    opacity: 0;
     transform: translateY(30px);
     animation: fadeInUp 0.8s forwards;
 }
@@ -706,4 +690,26 @@ footer {
     .modal-info {
         padding: 25px;
     }
+}
+
+/* Logo Image Styles */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+}
+
+/* About Us Image Styles (Rapikan) */
+.col-image img {
+    width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.col-image img:hover {
+    transform: scale(1.02);
 }
